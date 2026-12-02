@@ -1,0 +1,4 @@
+# Table 4: + Semantic caching. Retrieval is off, so the cache must be pre-populated:
+#   --set cache.dir=<a previous run>/cache --set cache.persist=false
+include: zero_shot.yaml
+cache: {enabled: true}

@@ -1,0 +1,17 @@
+# Full bRAGgen (all five modules). Paper values from the Supplementary Methods.
+model:
+  name: meta-llama/Meta-Llama-3-8B-Instruct
+  adapter: null            # path to the one-time LoRA domain-adaptation adapter, if any
+cache:     {enabled: true, capacity: 500, tau_c: 0.7, alpha: 0.6}
+retrieval: {enabled: true, pubmed: true, web: false, years_back: 7, exclude_source_pmid: true}
+fusion:    {enabled: true, k: 6, sim_threshold: 0.75, keyword_overlap: 2}
+generation: {num_samples: 6, temperature: 0.25, mc_dropout: true}
+uncertainty: {defer_to_retrieval: true, safe_threshold: 0.3}
+# Percentile calibration (see braggen/calibration.py); build with scripts/make_calibration.py.
+# null = uncalibrated (used for the calibration run itself).
+calibration_path: null
+constraints: {enabled: true, lambda_penalty: 0.5}
+tfams:
+  enabled: true
+  stability_path: runs/fisher/stability.pt   # build with scripts/build_fisher.py
+  tau: 0.55

@@ -1,0 +1,14 @@
+# Tested with Python 3.9, torch 2.1, transformers 4.46, peft 0.7.1
+torch>=2.1
+transformers>=4.43
+peft>=0.7
+sentence-transformers>=2.2
+faiss-cpu>=1.7        # optional; numpy index used if missing
+biopython>=1.80
+spacy>=3.4            # + python -m spacy download en_core_web_sm (optional; regex fallback)
+numpy
+pandas
+pyyaml
+requests
+beautifulsoup4
+duckduckgo-search     # optional, only for retrieval.web=true

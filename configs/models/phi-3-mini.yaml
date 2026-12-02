@@ -1,0 +1,2 @@
+# Paper table says "Phi-3-mini-12-8k" (likely the 128k-context instruct model).
+model: {name: microsoft/Phi-3-mini-128k-instruct, trust_remote_code: false}

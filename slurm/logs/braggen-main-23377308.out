@@ -1,0 +1,43 @@
+name, memory.total [MiB]
+NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-23 17:33:13,494 | INFO | run_batch | bRAGgen 1.0.0 | config 8ad921e924 | out runs/llama3_full_s100
+2026-11-23 17:33:13,571 | INFO | run_batch | Randomly sampled 100 rows (seed 0) -> sampled_ids.txt
+2026-11-23 17:33:13,572 | INFO | run_batch | 100 rows selected, 0 already done, 100 to run
+2026-11-23 17:33:14,096 | INFO | faiss.loader | Loading faiss with AVX2 support.
+2026-11-23 17:33:14,096 | INFO | faiss.loader | Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-11-23 17:33:14,096 | INFO | faiss.loader | Loading faiss.
+2026-11-23 17:33:14,470 | INFO | faiss.loader | Successfully loaded faiss.
+2026-11-23 17:33:17,510 | INFO | braggen.model | Loading base model meta-llama/Meta-Llama-3-8B-Instruct
+/home/bkr3as/.conda/envs/general/lib/python3.9/site-packages/torchvision/datapoints/__init__.py:12: UserWarning: The torchvision.datapoints and torchvision.transforms.v2 namespaces are still Beta. While we do not expect major breaking changes, some APIs may still change according to user feedback. Please submit any feedback you may have in this issue: https://github.com/pytorch/vision/issues/6753, and you can also check out https://github.com/pytorch/vision/issues/7319 to learn more about the APIs that we suspect might involve future changes. You can silence this warning by calling torchvision.disable_beta_transforms_warning().
+  warnings.warn(_BETA_TRANSFORMS_WARNING)
+/home/bkr3as/.conda/envs/general/lib/python3.9/site-packages/torchvision/transforms/v2/__init__.py:54: UserWarning: The torchvision.datapoints and torchvision.transforms.v2 namespaces are still Beta. While we do not expect major breaking changes, some APIs may still change according to user feedback. Please submit any feedback you may have in this issue: https://github.com/pytorch/vision/issues/6753, and you can also check out https://github.com/pytorch/vision/issues/7319 to learn more about the APIs that we suspect might involve future changes. You can silence this warning by calling torchvision.disable_beta_transforms_warning().
+  warnings.warn(_BETA_TRANSFORMS_WARNING)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.12s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.08s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.13s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.22it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.08it/s]
+2026-11-23 17:33:31,922 | WARNING | sentence_transformers.SentenceTransformer | No sentence-transformers model found with name emilyalsentzer/Bio_ClinicalBERT. Creating a new one with mean pooling.
+/home/bkr3as/.conda/envs/general/lib/python3.9/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+2026-11-23 17:33:43,175 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:33:45,618 | WARNING | braggen.retrieval.pubmed | Entrez efetch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:34:14,596 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:34:16,621 | WARNING | braggen.retrieval.pubmed | Entrez efetch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:34:28,197 | WARNING | braggen.retrieval.pubmed | Entrez efetch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:34:45,824 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:34:48,275 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:34:50,299 | WARNING | braggen.retrieval.pubmed | Entrez efetch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:35:07,779 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:35:09,819 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:35:11,873 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:35:26,784 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:35:28,805 | WARNING | braggen.retrieval.pubmed | Entrez efetch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:35:45,044 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:35:47,083 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:35:49,145 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:35:51,395 | WARNING | braggen.retrieval.pubmed | Entrez efetch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:36:05,821 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:36:08,261 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:36:10,296 | WARNING | braggen.retrieval.pubmed | Entrez efetch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:36:45,036 | WARNING | braggen.retrieval.pubmed | Entrez efetch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:37:10,145 | WARNING | braggen.retrieval.pubmed | Entrez esearch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:37:12,568 | WARNING | braggen.retrieval.pubmed | Entrez efetch failed (HTTP Error 429: Too Many Requests), attempt 1
+2026-11-23 17:37:41,708 | WARNING | braggen.retrieval.pubmed | Entrez efetch failed (HTTP Error 429: Too Many Requests), attempt 1

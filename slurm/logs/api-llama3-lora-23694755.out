@@ -1,0 +1,56 @@
+name, memory.total [MiB]
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB
+2026-11-30 16:37:13,225 | INFO | run_batch | bRAGgen 1.0.0 | config 163abf2f67 | out runs/api_compare/llama3-lora
+2026-11-30 16:37:13,244 | INFO | run_batch | Restricted to 30 ids from runs/api_compare/ids.txt
+2026-11-30 16:37:13,244 | INFO | run_batch | 30 rows selected, 0 already done, 30 to run
+2026-11-30 16:37:13,258 | INFO | faiss.loader | Loading faiss with AVX512 support.
+2026-11-30 16:37:13,294 | INFO | faiss.loader | Successfully loaded faiss with AVX512 support.
+2026-11-30 16:37:17,297 | INFO | braggen.model | Loading base model meta-llama/Meta-Llama-3-8B-Instruct
+`torch_dtype` is deprecated! Use `dtype` instead!
+/home/bkr3as/.conda/envs/qa-final/lib/python3.11/site-packages/torch/cuda/__init__.py:287: UserWarning: 
+NVIDIA RTX PRO 6000 Blackwell Server Edition with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_37 sm_90.
+If you want to use the NVIDIA RTX PRO 6000 Blackwell Server Edition GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+2026-11-30 16:37:18,336 | INFO | accelerate.utils.modeling | We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.36it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.48it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.60it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.16it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.86it/s]
+2026-11-30 16:37:21,026 | INFO | braggen.model | Loading LoRA adapter ../bariatric-lora-adapter
+/home/bkr3as/.conda/envs/qa-final/lib/python3.11/site-packages/torch/cuda/__init__.py:287: UserWarning: 
+NVIDIA RTX PRO 6000 Blackwell Server Edition with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_37 sm_90.
+If you want to use the NVIDIA RTX PRO 6000 Blackwell Server Edition GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+Traceback (most recent call last):
+  File "/sfs/weka/scratch/bkr3as/BRAG_copy/braggen/scripts/run_batch.py", line 208, in <module>
+    main()
+  File "/sfs/weka/scratch/bkr3as/BRAG_copy/braggen/scripts/run_batch.py", line 168, in main
+    system = BRAGgen(cfg, anchor_log=os.path.join(args.out, "anchors.jsonl"))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sfs/weka/scratch/bkr3as/BRAG_copy/braggen/braggen/pipeline.py", line 43, in __init__
+    self.lm = lm or LanguageModel(cfg.model)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sfs/weka/scratch/bkr3as/BRAG_copy/braggen/braggen/model.py", line 27, in __init__
+    model, tokenizer = self._load(cfg)
+                       ^^^^^^^^^^^^^^^
+  File "/sfs/weka/scratch/bkr3as/BRAG_copy/braggen/braggen/model.py", line 52, in _load
+    model = PeftModel.from_pretrained(model, cfg.adapter, is_trainable=False)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bkr3as/.conda/envs/qa-final/lib/python3.11/site-packages/peft/peft_model.py", line 560, in from_pretrained
+    model = MODEL_TYPE_TO_PEFT_MODEL_MAPPING[config.task_type](
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bkr3as/.conda/envs/qa-final/lib/python3.11/site-packages/peft/peft_model.py", line 1885, in __init__
+    super().__init__(model, peft_config, adapter_name, **kwargs)
+  File "/home/bkr3as/.conda/envs/qa-final/lib/python3.11/site-packages/peft/peft_model.py", line 132, in __init__
+    self.base_model._cast_adapter_dtype(
+  File "/home/bkr3as/.conda/envs/qa-final/lib/python3.11/site-packages/peft/tuners/tuners_utils.py", line 539, in _cast_adapter_dtype
+    cast_adapter_dtype(self.model, adapter_name=adapter_name, autocast_adapter_dtype=autocast_adapter_dtype)
+  File "/home/bkr3as/.conda/envs/qa-final/lib/python3.11/site-packages/peft/tuners/tuners_utils.py", line 2013, in cast_adapter_dtype
+    param.data = param.data.to(torch.float32)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: no kernel image is available for execution on the device
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

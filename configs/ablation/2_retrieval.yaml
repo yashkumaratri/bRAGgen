@@ -1,0 +1,4 @@
+# Table 4: + Retrieval (standard RAG; documents concatenated, no graph fusion)
+include: 1_cache.yaml
+retrieval:   {enabled: true}
+uncertainty: {defer_to_retrieval: true}

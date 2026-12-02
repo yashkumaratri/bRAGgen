@@ -1,0 +1,2 @@
+# Base model without a chat template -> plain instruction format is used automatically.
+model: {name: epfl-llm/meditron-7b}

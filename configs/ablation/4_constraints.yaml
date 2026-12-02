@@ -1,0 +1,3 @@
+# Table 4: + Clinical constraint reranking (full pipeline without TFAMS)
+include: 3_fusion.yaml
+constraints: {enabled: true}

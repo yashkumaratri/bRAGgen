@@ -1,0 +1,8 @@
+# Complete bRAGgen as published: Llama-3-8B-Instruct + bariatric LoRA (one-time domain
+# adaptation), semantic cache, PubMed retrieval, graph fusion, TFAMS, MC-dropout uncertainty,
+# constraint reranking and percentile calibration. Paths are relative to the repo root.
+# Build the TFAMS statistics and calibration for this exact model+adapter first (README).
+include: full.yaml
+model: {name: meta-llama/Meta-Llama-3-8B-Instruct, adapter: "${BRAGGEN_ADAPTER:-adapters/bariatric-lora}"}
+tfams: {enabled: true, stability_path: runs/fisher/stability.pt}
+calibration_path: runs/calib/calibration.json

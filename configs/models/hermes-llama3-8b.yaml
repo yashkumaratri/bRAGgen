@@ -1,0 +1,2 @@
+# Paper: "Hermes-Llama3-8B". Confirm the exact checkpoint used in the study.
+model: {name: NousResearch/Hermes-2-Pro-Llama-3-8B}

@@ -1,0 +1,3 @@
+# Table 4: + Graph-based evidence fusion
+include: 2_retrieval.yaml
+fusion: {enabled: true}

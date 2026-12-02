@@ -1,0 +1,10 @@
+# Table 4 row 1 / Table 1 "Zero-shot": base model, no evidence, no reranking.
+# Context-prompted baseline: this config + `--context-col context`.
+# Fine-tuned baseline:       this config + `--set model.adapter=<lora dir>`.
+include: ../full.yaml
+cache:       {enabled: false}
+retrieval:   {enabled: false}
+fusion:      {enabled: false}
+uncertainty: {defer_to_retrieval: false}
+constraints: {enabled: false}
+tfams:       {enabled: false}

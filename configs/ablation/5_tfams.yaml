@@ -1,0 +1,3 @@
+# Table 4: + TFAMS (== full bRAGgen)
+include: 4_constraints.yaml
+tfams: {enabled: true}
